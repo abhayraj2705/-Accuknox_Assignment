@@ -112,7 +112,7 @@ Open it in your browser and look at the JSON before writing code. The books are 
 **Step 2: Design the table.**
 ```
 books(
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  id INTEGER PRIMARY KEY,
   title TEXT NOT NULL,
   author TEXT NOT NULL,
   publication_year INTEGER,
@@ -218,7 +218,7 @@ This lets you *show* validation instead of just claiming it.
 **Step 2: Design the table.**
 ```
 users(
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  id INTEGER PRIMARY KEY,
   name TEXT NOT NULL,
   email TEXT NOT NULL UNIQUE
 )
