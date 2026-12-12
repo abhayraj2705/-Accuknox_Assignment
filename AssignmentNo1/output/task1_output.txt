@@ -1,6 +1,6 @@
 Fetching books from Open Library...
 Received 20 items from the API
-Saved 0 new books (already existing books were skipped)
+Saved 20 new books (already existing books were skipped)
 
 TITLE                                         | AUTHOR                         | YEAR
 -------------------------------------------------------------------------------------

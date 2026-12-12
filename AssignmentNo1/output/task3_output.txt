@@ -1,0 +1,28 @@
+Read 20 rows from task3_csv/users.csv
+Skipped (invalid email): Rahul Kumar -> rahul.gmail.com
+Skipped (blank name): ghost.user@example.com
+Skipped (duplicate email): Diya P -> diya.patel@example.com
+
+Read 20 | Inserted 17 | Skipped 3 (1 invalid email, 1 blank name, 1 duplicate)
+
+ID   | NAME                 | EMAIL
+------------------------------------------------------------
+1    | Aarav Sharma         | aarav.sharma@example.com
+2    | Diya Patel           | diya.patel@example.com
+3    | Rohan Mehta          | rohan.mehta@example.com
+4    | Sneha Iyer           | sneha.iyer@example.com
+5    | Kabir Singh          | kabir.singh@example.com
+6    | Ananya Rao           | ananya.rao@example.com
+7    | Vihaan Gupta         | vihaan.gupta@example.com
+8    | Isha Nair            | isha.nair@example.com
+9    | Arjun Reddy          | arjun.reddy@example.com
+10   | Meera Joshi          | meera.joshi@example.com
+11   | Kunal Verma          | kunal.verma@example.com
+12   | Pooja Das            | pooja.das@example.com
+13   | Priya Menon          | priya@example.com
+14   | Nikhil Jain          | nikhil.jain@example.com
+15   | Sara Khan            | sara.khan@example.com
+16   | Tanvi Bose           | tanvi.bose@example.com
+17   | Varun Pillai         | varun.pillai@example.com
+------------------------------------------------------------
+Total users in database: 17
