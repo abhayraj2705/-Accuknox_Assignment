@@ -1,0 +1,28 @@
+Fetching books from Open Library...
+Received 20 items from the API
+Saved 0 new books (already existing books were skipped)
+
+TITLE                                         | AUTHOR                         | YEAR
+-------------------------------------------------------------------------------------
+Programming Python                            | Mark Lutz                      | 1996
+Python                                        | Mark Lutz                      | 1998
+Learning Python                               | Mark Lutz, David Ascher        | 1999
+Python, The Complete Reference                | Martin C. Brown                | 2001
+Python Cookbook                               | Alex Martelli, David Ascher, D | 2002
+Core Python programming                       | Wesley Chun                    | 2006
+Think Python                                  | Allen B. Downey, Allen Downey  | 2009
+Beginning Python                              | James R. Payne                 | 2010
+Head First Python                             | Paul Barry                     | 2010
+Python For Data Analysis                      | Wes McKinney                   | 2012
+Black Hat Python                              | Justin Seitz, Tim Arnold       | 2014
+Fluent Python                                 | Luciano Ramalho                | 2015
+Automate the Boring Stuff with Python         | Al Sweigart                    | 2015
+Effective Python                              | Brett Slatkin                  | 2015
+Core Python Programming                       | R. Nageswara Rao               | 2016
+Python for Everybody                          | Charles R. Severance           | 2016
+Python                                        | Byron Francis                  | 2016
+Python                                        | Joshua Welsh                   | 2017
+Python Crash Course, 2nd Edition              | Eric Matthes                   | 2019
+Python Crash Course, 3rd Edition              | Eric Matthes                   | 2022
+-------------------------------------------------------------------------------------
+Total books in database: 20
