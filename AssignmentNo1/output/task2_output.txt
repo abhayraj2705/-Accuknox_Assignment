@@ -1,0 +1,10 @@
+Fetching scores from http://localhost:8000/students.json ...
+Received 14 records
+Skipped Rahul: score 105 is outside 0-100
+Skipped Nisha: score is missing or not a number
+
+Students counted : 12
+Average score    : 73.58
+Highest score    : 97
+Lowest score     : 45
+Chart saved to output/scores_chart.png
